@@ -20,9 +20,11 @@
 
 | Week | Target | Logged | Status | Notes |
 |------|--------|--------|--------|-------|
-| Week 14 (Apr 1–7) | 30+ | 0 | 📝 In progress | Fresh start — targets will update daily |
+| Week 13 (Mar 29–31) | — | 9h | ✅ Complete | Lombok trip — flight + evening sessions |
+| Week 14 (Apr 1–7) | 23h | 0h | 📝 In progress | Lombok + moving hotel (Day 9) |
+| Week 15 (Apr 8–13) | 16h | 0h | 📝 Upcoming | Final push before mocks |
 
-**Cumulative hours logged this term**: 0 hours
+**Cumulative hours logged this term**: 9 hours (Mar) + counting
 
 ---
 
@@ -46,9 +48,16 @@
 
 ## Recent Study Sessions
 
-```
-To be populated from logs/2026-04.md
-```
+| Date | Subject | Topic | Hours |
+|------|---------|-------|-------|
+| 29 Mar | Physics | Forces, Moments, Universe | 2h |
+| 29 Mar | Mathematics | Quadratics, functions | 1h |
+| 30 Mar | Chemistry | Periodic table, energetics, Electrolysis, reactivity, metals | 1h |
+| 30 Mar | Biology | Organisms, Movement, cells, variety of living organisms | 1h |
+| 30 Mar | English Language | Creative writing, Unseen | 1h |
+| 31 Mar | DT | Materials properties, types, forms, manufacturing | 1h |
+| 31 Mar | Economics | Mixed Economy (section 1) | 1h |
+| 31 Mar | Chemistry | [continuation] | 1h |
 
 ---
 

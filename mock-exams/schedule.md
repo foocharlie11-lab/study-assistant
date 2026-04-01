@@ -22,7 +22,7 @@ Once you receive the official mock exam timetable from your school, fill in this
 | Physics | — | Tue 14-Apr | 14:00–15:30 | 1.5h | MA & MPR | Session 3 |
 | Biology | — | Wed 15-Apr | 14:00–15:30 | 1.5h | MA & MPR | Session 3 |
 | English Literature | — | Thu 16-Apr | 14:00–15:30 | 1.5h | MA & MPR | Session 3 |
-| Chinese | — | [TBD] | [TBD] | — | — | Check college schedule |
+| Chinese | — | Fri 17-Apr | 14:00–15:30 | 1.5h | MA | Session 3 — Mandarin |
 | DT | — | Wed 22-Apr | 08:40–10:10 | 1.5h | MPR | Session 1 |
 | Mathematics | — | Mon 20-Apr | 14:00–15:30 | 1.5h | MA & MPR | Session 3 |
 | Further Mathematics | — | Tue 21-Apr | 11:00–12:30 | 1.5h | MA | Session 2 |
